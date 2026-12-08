@@ -1,0 +1,25 @@
+RIZ STUDIO V7.0 — CHANGELOG
+
+DASAR VERSI
+- Dibangun di atas V6.9. Semua fitur lama tetap ada. Total adegan: 49 (sebelumnya 41).
+- Service Worker cache: riz-studio-v7-0. Muat ulang dua kali setelah deploy.
+
+8 CERITA BARU (semua bertanda 🎬 Cerita, latar digambar di dalam adegannya)
+1. Pematang Sawah      - kabut tebal, berjalan di pematang, matahari terbit di balik gunung, bangau terbang. Cocok: Healing, Mulai Lagi.
+2. Atap Malam          - duduk memeluk lutut di atap genteng, jendela kota padam satu per satu, bintang jatuh, satu jendela menyala. Cocok: Overthinking, Sendiri tapi Utuh.
+3. Jejak di Pantai     - jejak kaki dihapus ombak saat matahari tenggelam, lalu melambai pada perahu. Cocok: Ikhlas, Rindu.
+4. Lorong Lampu Jalan  - lorong gelap, berhenti di bawah lampu mati, lampu di depan menyala berurutan, kucing menyambut. Cocok: Overthinking.
+5. Jembatan Gantung    - ragu di tepi jurang, batu jatuh, melangkah menyeberang menuju cahaya. Cocok: Berani Melangkah.
+6. Kereta Lewat di Bawah - melambai dari jembatan pada kereta senja, sinyal merah berubah hijau. Cocok: Rindu & Melepaskan.
+7. Berkemas            - bingkai, buku, dan baju melayang ke koper, kalender terlepas, pintu terbuka, ia pergi. Cocok: Ikhlas, Mulai Lagi.
+8. Hujan Reda          - berteduh di emperan toko, awan membuka, matahari mengintip, pelangi tergambar, melangkah keluar. Cocok: Healing.
+
+PENDAFTARAN
+- Masuk ke daftar adegan, Mode Cerita, Generator Mood, dan suara ambient otomatis (angin / malam / air / hujan).
+- Berkemas dihitung sebagai adegan dalam ruangan untuk Latar Tambahan.
+- Tiga adegan V6.6 yang sebelumnya tidak masuk mood kini ikut: Tanaman Tumbuh, Lentera Dilepas, Kapal Kertas. Jalan Anjing dan Kembang Api juga dimasukkan.
+
+CATATAN
+- Kamera, Kejutan, Tokoh Tetap, Waktu Kejadian, Perjalanan Waktu, cuaca, flip, dan wobble sudah diuji ikut bekerja pada 8 adegan baru.
+- Adegan baru selalu memutar ceritanya penuh (seperti Lentera Dilepas dan Kapal Kertas); sakelar Mode Cerita tidak mematikannya.
+- Ekspor MP4 sungguhan dan tampilan di HP asli tetap perlu dicoba di perangkat Anda.
